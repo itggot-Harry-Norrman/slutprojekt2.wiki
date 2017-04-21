@@ -1,0 +1,1 @@
+Idé: Klock Jämförelserer 
