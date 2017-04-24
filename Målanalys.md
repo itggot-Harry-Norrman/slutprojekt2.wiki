@@ -8,3 +8,6 @@
 
 **Mål:** Lätt kunna hitta en klocka och testa hur den ser ut på ett lätt sett, minimalistisk sida då klockanvändare tänker på stil, spara så mycket pengar som möjligt. 
 
+**2.5 Mål hos beställare:** Sälja så mycket klockor som möjligt, få folk intresserade med sin nytänkande idé.
+
+**2.6 Konflikter mellan målen:** Kunderna vill inte köpa mycket och spara pengar medans företaget vill sälja sin produkt i en så stor mängd som möjligt. 
