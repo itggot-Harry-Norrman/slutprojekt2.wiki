@@ -13,3 +13,11 @@
 **Problem och utmaningar:** Gillar inte sidans utseende och beteende än, måste ändra designen.
 
 **Nästa delmål:** Bli klar med målanalysen komma på konflikter + ändra sidans design
+
+### 8/5 - 2017
+
+**Ändringar:** Nya bilder till "galleriet" + ändrat scrollbar stilen
+
+**Problem och utmaningar:** Behövt söka upp hur man ändrar scrollbars eftersom jag inte tidigare visste.
+
+**Nästa delmål:** Bli klar med målanalysen komma på konflikter + ändra sidans design
