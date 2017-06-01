@@ -16,8 +16,16 @@
 
 ### 8/5 - 2017
 
-**Ändringar:** Nya bilder till "galleriet" + ändrat scrollbar stilen
+**Ändringar:** Nya bilder till "galleriet" + ändrat scrollbar stilen.
 
 **Problem och utmaningar:** Behövt söka upp hur man ändrar scrollbars eftersom jag inte tidigare visste.
 
 **Nästa delmål:** Bli klar med målanalysen komma på konflikter + ändra sidans design
+
+### 15/5 - 2017
+
+**Ändringar:** En ny startsida och har ännu en gång ändrat mina cards utseende.
+
+**Problem och utmaningar:** Allmänna buggar som jag behövt fixa.
+
+**Nästa delmål:** Bli klar med målanalysen komma på konflikter + ändra sidans design fortfarande.
