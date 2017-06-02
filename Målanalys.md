@@ -10,4 +10,4 @@
 
 **2.5 Mål hos beställare:** Sälja så mycket klockor som möjligt, få folk intresserade med sin nytänkande idé, annonser i appen.
 
-**2.6 Konflikter mellan målen:** Kunderna vill inte köpa mycket och spara pengar medans företaget vill sälja sin produkt i en så stor mängd som möjligt. 
+**2.6 Konflikter mellan målen:** Kunderna vill inte köpa mycket och spara pengar medans företaget vill sälja sin produkt i en så stor mängd som möjligt. Företaget vill alltså annonsera så mycket som möjligt medans kundernas mål antagligen är att på något sätt spara pengar vilket krockar ganska rejält. En lösning på detta skulle vara att minimera reklamen på sidan t.ex bara ha reklam på desktop sidan.
