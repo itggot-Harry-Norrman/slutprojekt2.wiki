@@ -61,3 +61,10 @@
 **Problem och utmaningar:** Samma som förra gången behövde jag kolla upp saker kring javascript.
 
 **Nästa delmål:** Göra klart scripten på sidan + anpassa för olika plattformar.
+
+### 2/6 - 2017
+
+**Ändringar:** Blivit färdig med mobilanpassningen och javascripten.
+
+**Problem och utmaningar:** Haft en massa oturliga buggar när jag flyttat den till mobil.
+
